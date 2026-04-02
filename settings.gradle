@@ -1,2 +1,2 @@
 include ':app'
-rootProject.name = "Retrofit REST API Client"
+rootProject.name = "Modern Retrofit Photo Feed"

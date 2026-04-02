@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="surface_light">#0F172A</color>
+    <color name="text_dark">#E2E8F0</color>
+    <color name="placeholder">#1E293B</color>
+    <color name="brand_primary_dark">#34D399</color>
+</resources>

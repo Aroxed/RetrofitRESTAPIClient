@@ -1,5 +1,12 @@
 <resources>
-    <string name="app_name">Retrofit REST API Client</string>
-    <string name="image">Image</string>
-    <string name="title">title</string>
+    <string name="app_name">Modern Retrofit Photo Feed</string>
+    <string name="screen_title">Photo Feed</string>
+    <string name="screen_subtitle">JSONPlaceholder + Retrofit + ViewModel</string>
+    <string name="photo_list_content_description">List of loaded photos</string>
+    <string name="photo_thumbnail_content_description">Photo thumbnail</string>
+    <string name="loading_label">Loading photos...</string>
+    <string name="retry_button">Try again</string>
+    <string name="error_title">Unable to load photos</string>
+    <string name="error_message">Check the network connection and retry the request.</string>
+    <string name="photo_meta">Photo #%1$d • Album %2$d</string>
 </resources>
